@@ -1,0 +1,7 @@
+{
+  "appId": "com.mytasbeeh.app",
+  "appName": "MyTasbeeh",
+  "webDir": "www",
+  "backgroundColor": "#03150F",
+  "server": { "androidScheme": "https" }
+}
